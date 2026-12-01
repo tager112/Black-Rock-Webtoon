@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Black Rock — Webtoon Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #09090d;
+    color: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 36px 16px 64px;
+  }
+  .hub {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero {
+    padding: 22px;
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.25), #111827);
+    border-left: 4px solid #a855f7;
+    border-radius: 6px;
+  }
+  .hero h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .hero p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #cbd5e1;
+    line-height: 1.45;
+  }
+  .ep-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 20px;
+    background: #10121b;
+    border: 2px solid #1f2433;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #f8fafc;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .ep-card:hover {
+    border-color: #a855f7;
+    transform: translateY(-2px);
+  }
+  .ep-num {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #c084fc;
+  }
+  .ep-title {
+    display: block;
+    margin-top: 3px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .read-pill {
+    background: #a855f7;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 13px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <main class="hub">
+    <header class="hero">
+      <h1>Black Rock</h1>
+      <p>Early Reader Preview — Select an episode below to read vertically on phone, tablet, or laptop.</p>
+    </header>
+
+    <a class="ep-card" href="chapter-1.html">
+      <div>
+        <span class="ep-num">Episode 01</span>
+        <span class="ep-title">Chapter 1: To Be a Father</span>
+      </div>
+      <span class="read-pill">Read &rarr;</span>
+    </a>
+
+    <a class="ep-card" href="chapter-2.html">
+      <div>
+        <span class="ep-num">Episode 02</span>
+        <span class="ep-title">Chapter 2: Dirt, Teeth, and Old Gods</span>
+      </div>
+      <span class="read-pill">Read &rarr;</span>
+    </a>
+      <a class="ep-card" href="chapter-3.html">
+      <div>
+        <span class="ep-num">Episode 03</span>
+        <span class="ep-title">Chapter 3: Blood, Glass, and Oaths</span>
+      </div>
+      <span class="read-pill">Read &rarr;</span>
+    </a>
+  </main>
+</body>
+</html>
